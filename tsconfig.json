@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
     "target": "es5",
+    "ignoreDeprecations": "6.0",
+    "skipLibCheck": true,
     "module": "commonjs",
     "declaration": true,
     "rootDir": "src",
@@ -11,6 +13,8 @@
     "typeRoots": [
       "./src",
       "./node_modules/@types"
-    ]
-  }
+    ],
+    "types": ["node", "mocha"]
+  },
+  "exclude": ["src/**/*.test.ts"]
 }
