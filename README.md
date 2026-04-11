@@ -4,7 +4,7 @@ In very early stage, only the hard thing, averaging angles, is implemented
 
 ### TODO
 - [ ] add schema titles etc
-- [ ] github actions: prettier, lint, release and publish
+- [ ] github actions: release and publish
 - [ ] null handling
 - [ ] implement linear average
 - [ ] implement angular min & max

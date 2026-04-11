@@ -61,7 +61,7 @@ interface App extends Logging {
   handleMessage: any
 }
 
-interface FlatValue {
+export interface FlatValue {
   path: Path
   value: Value
   context: Context
@@ -133,7 +133,7 @@ export default function InfluxPluginFactory(app: App): Plugin {
   }
 }
 
-const pipeToAngleAverage = (o: Observable<FlatValue>, numberOfUpdates: number) =>
+export const pipeToAngleAverage = (o: Observable<FlatValue>, numberOfUpdates: number) =>
   o.pipe(
     filter((value: FlatValue) => !value.$source.endsWith(SOURCE_POSTFIX)),
     map<FlatValue, AngularValue>(({ value, $source }) => ({
